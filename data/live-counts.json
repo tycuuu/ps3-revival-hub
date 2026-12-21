@@ -1,31 +1,26 @@
 {
-  "checkedAt": "2026-12-21T11:45:56Z",
+  "checkedAt": "2026-12-21T20:28:10Z",
   "games": {
-    "buzz! quiz tv": {
-      "players": 1,
-      "source": "Buzz! Revival · PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
-    },
     "battlefield: bad company 2": {
-      "players": 30,
+      "players": 13,
       "source": "PS Restored · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z",
+      "checkedAt": "2026-12-21T20:28:10Z",
       "servers": [
         {
           "name": "Conquest · Panama Canal",
-          "players": 5
+          "players": 0
         },
         {
           "name": "Conquest · Arica Harbor",
-          "players": 5
+          "players": 0
         },
         {
           "name": "Rush · Valparaiso",
-          "players": 10
+          "players": 13
         },
         {
           "name": "Squad Rush · Panama Canal",
-          "players": 5
+          "players": 0
         },
         {
           "name": "Squad Deathmatch · Panama Canal",
@@ -33,14 +28,14 @@
         },
         {
           "name": "Rush · Arica Harbor",
-          "players": 5
+          "players": 0
         }
       ]
     },
     "battlefield: bad company 2 vietnam": {
       "players": 0,
       "source": "PS Restored · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z",
+      "checkedAt": "2026-12-21T20:28:10Z",
       "servers": [
         {
           "name": "Conquest · Hill 137",
@@ -55,7 +50,7 @@
     "battlefield: bad company": {
       "players": 1,
       "source": "PS Restored · PSN / PS3 + BFBC1.online",
-      "checkedAt": "2026-12-21T11:45:56Z",
+      "checkedAt": "2026-12-21T20:28:10Z",
       "servers": [
         {
           "name": "BC Gold Rush · bc1-1",
@@ -76,49 +71,55 @@
       ]
     },
     "killzone 2": {
-      "players": 0,
+      "players": 6,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
     },
     "killzone 3": {
-      "players": 0,
+      "players": 4,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
     },
     "motorstorm": {
       "players": 0,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
     },
     "motorstorm pacific rift": {
       "players": 0,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
     },
     "motorstorm apocalypse": {
-      "players": 1,
+      "players": 5,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
     },
     "resistance fall of man": {
-      "players": 0,
-      "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
-    },
-    "resistance 2": {
       "players": 1,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
+    },
+    "resistance 2": {
+      "players": 9,
+      "source": "PS Rewired · PSN / PS3",
+      "checkedAt": "2026-12-21T20:28:10Z"
     },
     "playstation home": {
       "players": 0,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
     },
     "socom confrontation": {
       "players": 0,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-21T11:45:56Z"
+      "checkedAt": "2026-12-21T20:28:10Z"
+    },
+    "buzz! quiz tv": {
+      "players": 1,
+      "source": "Buzz! Revival · PS3",
+      "checkedAt": "2026-12-21T11:45:56Z",
+      "stale": true
     }
   }
 }
