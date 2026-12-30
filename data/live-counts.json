@@ -1,46 +1,41 @@
 {
-  "checkedAt": "2026-12-30T14:56:01Z",
+  "checkedAt": "2026-12-30T21:07:21Z",
   "games": {
-    "buzz! quiz tv": {
-      "players": 2,
-      "source": "Buzz! Revival · PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
-    },
     "battlefield: bad company 2": {
-      "players": 13,
+      "players": 85,
       "source": "PS Restored · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z",
+      "checkedAt": "2026-12-30T21:07:21Z",
       "servers": [
         {
           "name": "Conquest · Panama Canal",
-          "players": 0
+          "players": 18
         },
         {
           "name": "Conquest · Arica Harbor",
-          "players": 0
+          "players": 18
         },
         {
           "name": "Rush · Valparaiso",
-          "players": 12
+          "players": 13
         },
         {
           "name": "Squad Rush · Panama Canal",
-          "players": 0
+          "players": 18
         },
         {
           "name": "Squad Deathmatch · Panama Canal",
-          "players": 1
+          "players": 0
         },
         {
           "name": "Rush · Arica Harbor",
-          "players": 0
+          "players": 18
         }
       ]
     },
     "battlefield: bad company 2 vietnam": {
       "players": 0,
       "source": "PS Restored · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z",
+      "checkedAt": "2026-12-30T21:07:21Z",
       "servers": [
         {
           "name": "Conquest · Hill 137",
@@ -53,14 +48,14 @@
       ]
     },
     "battlefield: bad company": {
-      "players": 2,
+      "players": 1,
       "source": "PS Restored · PSN / PS3 + BFBC1.online",
-      "checkedAt": "2026-12-30T14:56:01Z",
+      "checkedAt": "2026-12-30T21:07:21Z",
       "servers": [
         {
           "name": "BC Gold Rush · bc1-1",
           "url": "https://psrestored.online/bfbc1?server=bc1-1",
-          "players": 2
+          "players": 1
         },
         {
           "name": "BC Conquest · bc1-2",
@@ -76,49 +71,55 @@
       ]
     },
     "killzone 2": {
-      "players": 0,
+      "players": 17,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
+      "checkedAt": "2026-12-30T21:07:21Z"
     },
     "killzone 3": {
-      "players": 1,
+      "players": 8,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
+      "checkedAt": "2026-12-30T21:07:21Z"
     },
     "motorstorm": {
       "players": 0,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
+      "checkedAt": "2026-12-30T21:07:21Z"
     },
     "motorstorm pacific rift": {
-      "players": 0,
-      "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
-    },
-    "motorstorm apocalypse": {
-      "players": 0,
-      "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
-    },
-    "resistance fall of man": {
       "players": 1,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
+      "checkedAt": "2026-12-30T21:07:21Z"
+    },
+    "motorstorm apocalypse": {
+      "players": 3,
+      "source": "PS Rewired · PSN / PS3",
+      "checkedAt": "2026-12-30T21:07:21Z"
+    },
+    "resistance fall of man": {
+      "players": 0,
+      "source": "PS Rewired · PSN / PS3",
+      "checkedAt": "2026-12-30T21:07:21Z"
     },
     "resistance 2": {
-      "players": 2,
+      "players": 3,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
+      "checkedAt": "2026-12-30T21:07:21Z"
     },
     "playstation home": {
       "players": 0,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
+      "checkedAt": "2026-12-30T21:07:21Z"
     },
     "socom confrontation": {
       "players": 0,
       "source": "PS Rewired · PSN / PS3",
-      "checkedAt": "2026-12-30T14:56:01Z"
+      "checkedAt": "2026-12-30T21:07:21Z"
+    },
+    "buzz! quiz tv": {
+      "players": 2,
+      "source": "Buzz! Revival · PS3",
+      "checkedAt": "2026-12-30T14:56:01Z",
+      "stale": true
     }
   }
 }
